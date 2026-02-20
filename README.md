@@ -45,9 +45,9 @@ Right now, my GitHub is basically a construction site —
 half-finished tools, debug notes, and the occasional “aha!” moment.  
 I’m here to **ship, break, fix, and repeat** until the tools I build pay for themselves (and then some).
 
-![Nelson's GitHub stats](https://github-readme-stats.vercel.app/api?username=nelsliu&show_icons=true&theme=radical&hide_rank=false&count_private=true)
+![Nelson's GitHub stats](https://github-readme-stats-alpha-seven-66.vercel.app/api?username=nelsliu&show_icons=true&theme=radical&hide_rank=false&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nelsliu&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats-alpha-seven-66.vercel.app/api/top-langs/?username=nelsliu&layout=compact&theme=radical)
 
 Let’s connect:
 
